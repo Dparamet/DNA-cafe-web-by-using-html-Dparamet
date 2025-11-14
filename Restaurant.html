@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DNA cafe</title>
+         <style>
+            body{
+                background-color: #f8eee1;
+                color:#745232;
+                font-family: 'Arial', sans-serif;
+            }
+            header,footer{
+                background-color: #f9dcb8;
+                color:#512f17;
+                font-family: 'Arial', sans-serif;
+                border-radius: 10px;
+                padding: 10px 0;
+                
+            }
+            #section1 {
+                text-align: left;
+                width: 250;
+
+            }
+            .summary{
+                background-color: #f9dcb8;
+                color: #512f17;
+                padding : 10px 15px;
+                border-radius: 10px;
+                cursor: pointer;
+                font-weight: bold;
+                list-style: none;
+            }
+            #section1 details {
+                text-align: center;
+                width: 250px;
+            }
+            #section1 ul{
+                list-style: none;
+                padding-left: 0;
+                margin-top: 5px;
+                background-color: #e3ceb9;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            }
+            #section1 ul li a {
+                display:block;
+                text-decoration: none;
+                color:#745232;
+                padding: 10px 15px;
+
+            }
+            #section1 ul li a:hover {
+                background-color: #f4cd9e;
+                color: #512f17;
+            }
+            nav,h1,h2,h3,h4{
+                text-align: center;
+            }
+            
+            .hot , .Iced , .Tea{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-around;
+            }
+            .hot figure , .Iced figure , .Tea figure{
+                margin: 10px;
+                flex: 1 1 300px;
+                text-align: center;
+                min-width: 250px;
+                max-width: 300px;
+                background-color: #f9dcb8;
+                border-radius: 8px;
+                box-shadow: 0 4px 8px rgba(166, 0, 0, 0.1);
+                font-family: 'Arial', sans-serif;
+            }
+            .hot figure img , .Iced figure img , .Tea figure img{
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 10px;
+                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+                
+            }
+
+         </style>
+    </head>
+    <body>
+        <header>
+            
+           <h1 > DNA Cafe </h1>
+           <nav>
+            <p>welcome to DNA cafe</p>
+           </nav>
+           
+           
+        
+        </header>
+        <main>
+            <div class="Drink">
+            <section class="section" id="section1" >
+                
+                <details><summary><b>Drink</b></summary>
+                    <ul>
+                        <li><a href="#allDrink">All Drinks</a></li>
+                        <li><a href="#hotCoffee">Hot Coffee</a></li>
+                        <li><a href="#IcedCoffee">Iced Coffee</a></li>
+                        <li><a href="#TeaCoffee">Tea</a></li>
+                        
+                    </ul>  
+                </details>
+                
+            </section>
+            
+           
+            
+            <section class="AllDrink" id="allDrink">
+                <section class="hotCoffee" id="hotCoffee">
+                
+                    <h3 ><b>Hot Coffee</b></h3>
+                    <div class="hot">
+                     <figure>
+                         <img src="images/What_is_a_latte.webp" 
+                         alt="Hot coffee Latte" >
+                         <figcaption >Hot Latte</figcaption>
+
+                     </figure>
+                     <figure>
+                         
+                         <img src="images/espresso-coffee-recipe04-500x375.webp"
+                         alt="Hot coffee Espresso" >
+                         <figcaption >Hot Espresso</figcaption>
+
+                     </figure>
+                     <figure>
+                         
+                         <img src="images/image1-ouxf5.png"
+                         alt="Hot coffee Americano" >
+                         <figcaption >Hot Americano</figcaption>
+
+                     </figure>
+                     <figure>
+                         
+                         <img src="images/1024px-Cappuccino_at_Sightglass_Coffee.jpg"
+                         alt="Hot coffee Cappuccino" >
+                         <figcaption >Hot Cappuccino</figcaption>
+
+                     </figure>
+                     </div>
+                </section>
+                <section class="IcedCoffee" id="IcedCoffee">
+                
+                    <h3 ><b>Iced Drink</b></h3>
+                    <div class="Iced">
+                     <figure>
+                         <img src="images/iced latte.jpg" 
+                         alt="Iced coffee Latte" >
+                         <figcaption >Iced Latte</figcaption>
+
+                     </figure>
+                     <figure>
+                         
+                         <img src="images/iced-americano-.jpg"
+                         alt="Iced coffee Americano" >
+                         <figcaption >Iced Americano</figcaption>
+
+                     </figure>
+                     <figure>
+                         
+                         <img src="images/Iced_Cafe_Mocha.jpg"
+                         alt="Iced coffee Mocha" >
+                         <figcaption >Iced Mocha</figcaption>
+
+                     </figure>
+                     <figure>
+                         
+                         <img src="images/Iced_Cappuccino.jpg"
+                         alt="Iced coffee Cappuccino" >
+                         <figcaption >Iced Cappuccino</figcaption>
+
+                     </figure>
+                     </div>
+                     
+                </section>
+                <section class="TeaDrink" id="TeaDrink">
+                
+                        <h3 ><b>Tea Drink</b></h3>
+                     <div class="Tea">
+                     <figure>
+                         <img src="images/Thai-Iced-Tea-in-Plastic-Cup.jpg" 
+                         alt="Tea thai" >
+                         <figcaption >Thai Tea </figcaption>
+
+                     </figure>
+                     <figure>
+                         
+                         <img src="images/taiwanese-milk-tea-in-cup-1.jpg"
+                         alt="Taiwan milk tea" >
+                         <figcaption >Taiwan Milk Tea</figcaption>
+
+                     </figure>
+                     <figure>
+                         
+                         <img src="images/pibnk tea.webp"
+                         alt="Pink Tea" >
+                         <figcaption >Pink Tea</figcaption>
+
+                     </figure>
+                     <figure>
+                         
+                         <img src="images/greenn tea thai.jpg"
+                         alt="Green Tea" >
+                         <figcaption >Green Tea</figcaption>
+
+                     </figure>
+                     </div>
+                </section>
+            </section>
+                </div>
+        </main>
+        <footer >
+           
+            <h2 >Credit D paramet Dev</h2>
+            <span style="color: rgb(103, 77, 46);"> <h4 >DNA Cafe @2025</h4>
+        </footer>
+    </body>
+    
+</html>
